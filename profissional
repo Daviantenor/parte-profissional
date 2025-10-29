@@ -1,0 +1,63 @@
+def gerar_readme():
+    nome = "Davi Antenor"
+    idade = 16
+    escolaridade = "1° ano do ensino médio"
+    objetivo = "em busca do meu primeiro emprego na área de programação"
+
+    habilidades = """- Experiência com estruturas condicionais: `if`, `elif`, `else`
+- Boa compreensão de tratamento de erros com `try` e `except`
+- Interesse e prática em **automações simples** usando Python
+- Curioso e sempre disposto a aprender novas ferramentas e conceitos"""
+
+    pontos_fortes = """- Facilidade em aprender e se adaptar  
+- Interesse genuíno por tecnologia e programação  
+- Capacidade de resolver problemas com raciocínio lógico  
+- Dedicação e vontade de evoluir constantemente"""
+
+    aprendendo = "Aprofundando meus conhecimentos em **Python**, principalmente em **automação e lógica de programação**."
+
+    email = input("Digite seu e-mail (ou deixe em branco se quiser pular): ")
+    github = input("Digite o link do seu GitHub (ex: https://github.com/seu-usuario): ")
+
+    readme = f"""## 👋 Olá, eu sou {nome}
+
+🎯 **Estudante e entusiasta de programação | Explorando o mundo do Python**
+
+Meu nome é **{nome}**, tenho **{idade} anos** e atualmente estou no **{escolaridade}**.  
+Sou apaixonado por tecnologia e estou {objetivo}, com o objetivo de aprender cada vez mais e aplicar meus conhecimentos em projetos reais.
+
+---
+
+### 🐍 **Conhecimento em Python**
+{habilidades}
+
+---
+
+### 💪 **Pontos fortes**
+{pontos_fortes}
+
+---
+
+### 🌱 **Atualmente aprendendo**
+{aprendendo}
+
+---
+
+### 📫 **Contato**
+"""
+
+    if email:
+        readme += f"- ✉️ E-mail: {email}\n"
+    if github:
+        readme += f"- 🐙 [GitHub]({github})\n"
+
+    with open("README.md", "w", encoding="utf-8") as f:
+        f.write(readme)
+
+    print("\n✅ README.md criado com sucesso! Abra o arquivo na pasta do projeto para visualizar.")
+
+
+# Executar o sistema
+if __name__ == "__main__":
+    print("=== Gerador de README - Perfil de Davi Antenor ===\n")
+    gerar_readme()
